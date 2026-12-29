@@ -21,7 +21,7 @@ const App = () => {
       <Main>
         <Board
           grid={grid}
-          setGrid={useCallback(setGrid, [mainElement])}
+          setGrid={useCallback(setGrid, [setGrid])}
           mainElement={mainElement}
         />
       </Main>
